@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Real Estate UI</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #dfe9f3, #ffffff);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-weight: bold;
+    color: orange;
+}
+
+.btn {
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    padding: 40px 60px;
+    align-items: center;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 32px;
+}
+
+.search-box {
+    margin-top: 20px;
+}
+
+.search-box input {
+    padding: 10px;
+    width: 200px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.hero img {
+    width: 400px;
+    border-radius: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 40px 60px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+    width: 200px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h4 {
+    margin: 10px 0 5px;
+}
+
+.reviews {
+    padding: 40px 60px;
+}
+
+.review-box {
+    display: flex;
+    gap: 20px;
+}
+
+.review {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <div class="logo">Dzf</div>
+    <button class="btn">Sign Up</button>
+</div>
+
+<div class="hero">
+    <div class="hero-text">
+        <h1>Good Living Better Life</h1>
+        <p>Your Dreams Easily Here</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search location">
+            <button class="btn">Search</button>
+        </div>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="house">
+</div>
+
+<div class="cards">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+        <h4>Woodlands</h4>
+        <p>$2,000,000</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+        <h4>Old Lighthouse</h4>
+        <p>$4,400,000</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+        <h4>Cosmo House</h4>
+        <p>$2,200,000</p>
+    </div>
+</div>
+
+<div class="reviews">
+    <h2>What Our Users Say</h2>
+
+    <div class="review-box">
+        <div class="review">
+            <p>Best house experience ever!</p>
+            <strong>— Diana</strong>
+        </div>
+
+        <div class="review">
+            <p>Very easy and fast process.</p>
+            <strong>— John</strong>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
